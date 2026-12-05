@@ -55,6 +55,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/IO/M901.pins.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/RENAISSANCE/MODULES.RENAISSANCE.M901-Input-Module/PINOUTS/M901.pins.json"
  }
 }
